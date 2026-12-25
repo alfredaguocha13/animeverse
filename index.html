@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AnimeVerse</title>
+    <style>
+
+body {
+<nav>
+    <h2>AnimeVerse</h2>
+    <a href="#">Home</a>
+    <a href="#popular">Popular Anime</a>
+    <a href="#about">About</a>
+</nav>
+    background-color: #121212;
+    color: white;
+    font-family: Arial;
+    padding: 20px;
+}
+
+h1 {
+    color: #a855f7;
+}
+
+h2 {
+    color: #e879f9;
+}
+
+h3 {
+    color: #60a5fa;
+}
+.card {
+    background-color: #222;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 10px;
+    border-left: 4px solid #a855f7;
+}
+
+.card h3 {
+    margin-top: 0;
+}
+.anime-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background-color: #222;
+    padding: 15px;
+    border-radius: 10px;
+    border-left: 4px solid #a855f7;
+}
+.card {
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+.card img {
+    max-width: 100%;
+    height: auto;
+}
+
+.anime-list {
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+}
+nav {
+    background-color: #222;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    border-bottom: 2px solid #a855f7;
+}
+
+nav h2 {
+    color: #a855f7;
+    margin-right: auto;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+nav {
+    background-color: #222;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    border-bottom: 2px solid #a855f7;
+}
+
+nav h2 {
+    color: #a855f7;
+    margin-right: auto;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #a855f7;
+}
+#about {
+    background-color: #222;
+    padding: 25px;
+    margin-top: 30px;
+    border-radius: 10px;
+    border-left: 4px solid #a855f7;
+}
+
+#about h2 {
+    color: #a855f7;
+}
+#characters {
+    margin-top: 30px;
+    padding: 20px;
+    background-color: #181818;
+    border-radius: 12px;
+}
+
+#characters h2 {
+    color: #e879f9;
+}
+
+#characters .card {
+    margin-bottom: 15px;
+}
+</style>
+
+</head>
+<nav>
+    <h2>AnimeVerse</h2>
+    <a href="#">Home</a>
+    <a href="#popular">Popular Anime</a>
+    <a href="#about">About</a>
+    <a href="#characters">Characters</a>
+</nav>
+<body>
+
+    <h1>Welcome to AnimeVerse!</h1>
+
+    <p>Your home for anime information.</p>
+
+    <h2 id="popular">Popular Anime</h2>
+    <div class="anime-list">
+<div class="card">
+    <h3>Naruto</h3>
+ <img src="https://cdn.myanimelist.net/images/anime/13/17405.jpg"
+alt="Naruto anime poster" width="150">
+    <p>Genre: Action, Adventure</p>
+    <p>Episodes: 220</p>
+    <p>Release year: 2002</p>
+    <p>A young ninja dreams of becoming Hokage.</p>
+</div>
+
+<div class="card">
+    <h3>Bleach</h3>
+    <img src="https://bleach-anime.com/assets/img/top/main_07.jpg"
+alt="Bleach anime poster" width="150">
+    <p>Genre: Action, Supernatural</p>
+    <p>Episodes: 366</p>
+    <p>Release year: 2004</p>
+    <p>Ichigo Kurosaki becomes a Soul Reaper.</p>
+</div>
+
+<div class="card">
+    <h3>Attack on Titan</h3><img src="https://cdn.myanimelist.net/images/anime/10/47347.jpg"
+alt="Attack on Titan anime poster" width="150">
+    <p>Genre: Action, Dark Fantasy</p>
+    <p>Episodes: 89</p>
+    <p>Release year: 2013</p>
+    <p>Humanity fights for survival against Titans.</p>
+</div>
+</div>
+<div id="about">
+    <h2>About AnimeVerse</h2>
+    <p>AnimeVerse is a website dedicated to anime information, including genres, episodes, release dates and descriptions.</p>
+</div>
+<div id="characters">
+
+    <h2>Popular Characters</h2>
+
+    <div class="card">
+        <h3>Naruto Uzumaki</h3>
+        <p>Anime: Naruto</p>
+        <p>Role: Main protagonist</p>
+        <p>Village: Hidden Leaf Village</p>
+    </div>
+
+    <div class="card">
+        <h3>Ichigo Kurosaki</h3>
+        <p>Anime: Bleach</p>
+        <p>Role: Main protagonist</p>
+        <p>Occupation: Soul Reaper</p>
+    </div>
+
+    <div class="card">
+        <h3>Eren Yeager</h3>
+        <p>Anime: Attack on Titan</p>
+        <p>Role: Main protagonist</p>
+    </div>
+
+</div>
+</body>
+</html>
